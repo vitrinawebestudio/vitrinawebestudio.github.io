@@ -39,11 +39,11 @@ nav ul{display:flex;flex-wrap:wrap;gap:0 22px;list-style:none;margin:0;padding:0
 nav ul a{display:inline-block;padding-block:12px;text-decoration:none}
 nav ul a:hover{text-decoration:underline;text-underline-offset:4px}
 .cover{padding:clamp(16px,3vw,32px) max(5vw,18px) 0}
-.word{max-width:1240px;margin:0 auto;font-family:var(--serif);font-weight:400;font-size:clamp(84px,25.5vw,372px);line-height:.8;letter-spacing:-.045em;text-indent:-.05em;font-variation-settings:"opsz" 96;white-space:nowrap}
+.word{max-width:1240px;margin:0 auto;font-family:var(--serif);font-weight:400;font-size:calc(min(1240px, 100vw - 2*max(5vw,18px)) / 2.86);line-height:.8;letter-spacing:-.045em;text-indent:-.05em;font-variation-settings:"opsz" 96;white-space:nowrap}
 .strip{max-width:1240px;margin:clamp(14px,2vw,24px) auto 0;padding:10px 0;border-block:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;font-size:14px}
 
 /* Cover: text and a yellow stage with the phone */
-.cgrid{max-width:1240px;margin:clamp(32px,5vw,64px) auto 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,88px);align-items:center}
+.cgrid{max-width:1240px;margin:clamp(32px,5vw,64px) auto 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,88px);align-items:start}
 h1{font-size:clamp(36px,4.2vw,56px);letter-spacing:-.02em;max-width:13ch;margin-bottom:28px}
 .lede{font-size:clamp(17px,1.35vw,19px);max-width:36ch;color:var(--soft)}
 .lede strong{color:var(--ink);font-weight:600}
@@ -89,7 +89,7 @@ figure{margin:0}
 .steps .n{display:block;font-family:var(--serif);font-size:clamp(72px,8vw,120px);line-height:.8;letter-spacing:-.04em;margin-bottom:22px}
 .steps h3{font-size:24px;line-height:1.15;margin-bottom:10px}
 .steps li p{color:var(--soft);font-size:16px;margin:0}
-.steps mark{background:var(--yellow);color:var(--ink);padding:0 .2em}
+.steps mark{background:var(--yellow);color:var(--ink);padding:0 .2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
 /* Who it's for */
 .para{background:var(--ink);color:var(--paper)}
@@ -108,7 +108,7 @@ figure{margin:0}
 .price{background:var(--yellow)}
 .price h2{font-size:17px;font-family:var(--sans);font-weight:600;line-height:1.2}
 .amount{font-family:var(--serif);font-size:clamp(96px,19vw,260px);line-height:.82;letter-spacing:-.045em;margin:clamp(16px,2vw,28px) 0 0;white-space:nowrap;font-variation-settings:"opsz" 96}
-.per{font-size:18px;margin:clamp(14px,1.6vw,22px) 0 0}
+.per{font-size:18px;margin:clamp(26px,3vw,40px) 0 0}
 .terms{list-style:none;margin:clamp(44px,6vw,88px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(24px,3vw,44px)}
 .terms li{border-top:1px solid var(--rule);padding-top:16px;font-size:16px;line-height:1.5}
 .terms b{display:block;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2;margin-bottom:8px}
@@ -123,11 +123,11 @@ figure{margin:0}
 .contact .in{max-width:1240px;margin:0 auto;padding-top:clamp(48px,6vw,88px);border-top:1px solid var(--rule)}
 .contact h2{font-size:clamp(52px,9vw,136px);letter-spacing:-.04em;line-height:.9;max-width:11ch}
 .contact .lede{margin:28px 0 0}
-.ways{margin:clamp(36px,5vw,64px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.ways{margin:clamp(36px,5vw,64px) 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:0 clamp(24px,4vw,56px)}
 .ways div{border-top:1px solid var(--rule);padding:16px 0}
 .ways dt{font-size:15px;color:var(--soft);margin-bottom:8px}
 .ways dd{margin:0;font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.25}
-.ways a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;overflow-wrap:anywhere}
+.ways a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;overflow-wrap:break-word}
 .ways a:hover{text-decoration-thickness:2px}
 /* Placeholder: details still to fill in before going live */
 .ph{font-family:var(--sans);font-size:16px;display:inline-block;padding:6px 12px;border:1.5px dashed var(--ink);background:#FFF6D6}
@@ -279,7 +279,7 @@ footer{max-width:1240px;margin:clamp(64px,9vw,128px) auto 0;padding:18px 0 0;bor
     <p class="lede">Mándanos el nombre de tu negocio y te preparamos una vista previa.</p>
     <dl class="ways">
       <div><dt>WhatsApp</dt><dd><a href="https://wa.me/529935612702?text=Hola%2C%20me%20interesa%20una%20vista%20previa%20para%20mi%20negocio.">993 561 2702</a></dd></div>
-      <div><dt>Correo</dt><dd><a href="mailto:vitrinawebestudio@gmail.com">vitrinawebestudio@gmail.com</a></dd></div>
+      <div><dt>Correo</dt><dd><a href="mailto:vitrinawebestudio@gmail.com">vitrinawebestudio<wbr>@gmail.com</a></dd></div>
       <div><dt>Estudio</dt><dd>Mérida, Yucatán. También trabajamos a distancia.</dd></div>
     </dl>
   </div>
